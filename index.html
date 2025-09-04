@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- test -->
+<!-- <h2 class="bg-info"><i class="fab fa-facebook"></i>mmmm</h2> -->
+
+<section class="p-3">
+<div class="w-75 mx-auto">
+    <h1 class="text-center mb-4">Store <span class="text-primary">Management</span> System</h1>
+
+    <!-- inputs -->
+    <div class="form-floating mb-3">
+  <input oninput="validateForm(this)" type="text" class="form-control border " id="productName" placeholder="product name">
+ <p class="my-2 alert alert-danger d-none">⚠️ Input must start with a capital letter, contain 4–14 characters (letters, numbers, '_' or '-')"</p>
+  <label for="productName">Product Name</label>
+</div>
+    <div class="form-floating mb-3">
+  <input oninput="validateForm(this)" type="number" class="form-control border" id="productPrice" placeholder="product price">
+   <p class="my-2 alert alert-danger d-none">"⚠️ Price must be between 100 and 100000."</p>
+
+  <label for="productPrice">Product Price</label>
+</div>
+    <div class="form-floating mb-3">
+  <input oninput="validateForm(this)" type="text" class="form-control border" id="productCategory" placeholder="product category">
+   <p class="my-2 alert alert-danger d-none">"⚠️ Category must be one of: Mobile, TV, Laptop, or Smart Watch."</p>
+
+  <label for="productCategory">Product Category</label>
+</div>
+    <div class="form-floating mb-3">
+  <input oninput="validateForm(this)" type="text" class="form-control border" id="productDesc" placeholder="product desc">
+   <p class="my-2 alert alert-danger d-none">"⚠️ Description must be 4 to 300 characters"</p>
+
+  <label for="productDesc">Product Desc</label>
+</div>
+    <div class="form-floating mb-3">
+  <input oninput="validateForm(this)" type="file" class="form-control border" id="productImage" placeholder="product image">
+   <p class="my-2 alert alert-danger d-none">"⚠️ Image must have a valid extension: .jpg, .png, or .svg."</p>
+
+  <label for="productImage">Product Image</label>
+</div>
+<button id="addBtn" onclick="addProduct()" class="btn btn-outline-primary">Add Product</button>
+<button onclick="saveUpdate()" class="btn btn-outline-warning d-none" id="saveBtn" type="submit">Save Product</button>
+
+</div>
+</section>
+
+
+<!-- Cards -->
+<section class="p-3 mx-auto w-75">
+    <input oninput="searchProduct()"    type="search" class="form-control my-3" placeholder="search by name:" id="searchInput">
+    <div id="rowData" class="row g-3">
+       
+    </div>
+</section>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
